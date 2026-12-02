@@ -1,0 +1,483 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.12, rate_limit;st=ok;dur=0.07, schema;st=ok;dur=0.18, read;st=ok;dur=0.64
+x-cloud-trace-context=15033f2d660fee02aa580b3f53d544ca
+date=Wed, 02 Dec 2026 10:00:05 GMT
+server=Google Frontend
+Content-Length=14625
+Body: {
+    "quantidade": 66,
+    "usuarios": [
+        {
+            "nome": "Flossie",
+            "email": "armand.wiegand@hotmail.com",
+            "password": "vd81htvw1gsyj1",
+            "administrador": "true",
+            "_id": "nmFNKXATViYDWL2M"
+        },
+        {
+            "nome": "Lora_Mayert41",
+            "email": "Mohammed_West@yahoo.com",
+            "password": "158457333",
+            "administrador": "true",
+            "_id": "vJv20empDrGmyMVD"
+        },
+        {
+            "nome": "Shana_Emmerich",
+            "email": "Adelia_McKenzie@yahoo.com",
+            "password": "162988127",
+            "administrador": "true",
+            "_id": "2hjhCcevRyLkxVxd"
+        },
+        {
+            "nome": "Abel_Heathcote37",
+            "email": "Fermin.Beatty57@hotmail.com",
+            "password": "662772844",
+            "administrador": "true",
+            "_id": "qsIhBY8iYGi8NZoj"
+        },
+        {
+            "nome": "Lulu.Kuhn",
+            "email": "Albert.Douglas49@gmail.com",
+            "password": "627920992",
+            "administrador": "true",
+            "_id": "1hxuVaprOKwTlJVo"
+        },
+        {
+            "nome": "Yvette.Satterfield85",
+            "email": "Clementina.Hodkiewicz@yahoo.com",
+            "password": "044894289",
+            "administrador": "true",
+            "_id": "qsTTzC2uOWZpJk58"
+        },
+        {
+            "nome": "Lamar47",
+            "email": "Heloise_Bechtelar33@hotmail.com",
+            "password": "200713179",
+            "administrador": "true",
+            "_id": "h8hLpeye5NFT3T5H"
+        },
+        {
+            "nome": "Kamren_Keeling48",
+            "email": "Rosalia_Steuber@hotmail.com",
+            "password": "954340138",
+            "administrador": "true",
+            "_id": "NbSo3AVrifEcKTz3"
+        },
+        {
+            "nome": "Leonora.Steuber",
+            "email": "Bartholome.Cassin@yahoo.com",
+            "password": "978069455",
+            "administrador": "true",
+            "_id": "RqsZcZfCt5WvbKoo"
+        },
+        {
+            "nome": "Rex_Ortiz",
+            "email": "Mathias.Heller21@hotmail.com",
+            "password": "916774398",
+            "administrador": "true",
+            "_id": "iVXDMWdF9bF8Phqi"
+        },
+        {
+            "nome": "Efrain91",
+            "email": "Myrna_Wilkinson@yahoo.com",
+            "password": "006245586",
+            "administrador": "true",
+            "_id": "nYhUZM3mNh8uAwfJ"
+        },
+        {
+            "nome": "Tristin_Schamberger18",
+            "email": "Graciela.Tremblay19@yahoo.com",
+            "password": "070666199",
+            "administrador": "true",
+            "_id": "kLQUP0yAIfu9UB6v"
+        },
+        {
+            "nome": "Giovanna_Walter",
+            "email": "Elvie.Metz50@hotmail.com",
+            "password": "037027591",
+            "administrador": "true",
+            "_id": "c6pXd6tqJ64ils82"
+        },
+        {
+            "nome": "Darrin15",
+            "email": "Vernie.Koss88@hotmail.com",
+            "password": "270692303",
+            "administrador": "true",
+            "_id": "f9DZZpKC4WylAYXO"
+        },
+        {
+            "nome": "Liza59",
+            "email": "Michelle_Cremin84@hotmail.com",
+            "password": "466252886",
+            "administrador": "true",
+            "_id": "egnMxzu4WEaukBuO"
+        },
+        {
+            "nome": "Adolphus39",
+            "email": "Margarete78@gmail.com",
+            "password": "233801586",
+            "administrador": "true",
+            "_id": "c6rx00Q4aeY3VCtR"
+        },
+        {
+            "nome": "Tom74",
+            "email": "Lottie_Spencer34@yahoo.com",
+            "password": "281106335",
+            "administrador": "true",
+            "_id": "KePDnkU2GuA1RQBS"
+        },
+        {
+            "nome": "Melody64",
+            "email": "Emmet_Reilly@gmail.com",
+            "password": "473601798",
+            "administrador": "true",
+            "_id": "QtQrPELd1Su6u8fW"
+        },
+        {
+            "nome": "Verda95",
+            "email": "Alice20@hotmail.com",
+            "password": "089051828",
+            "administrador": "true",
+            "_id": "LzdL46DNmdhTPpyF"
+        },
+        {
+            "nome": "Lilliana22",
+            "email": "Verner35@gmail.com",
+            "password": "622172980",
+            "administrador": "true",
+            "_id": "E3WYomrcOTtNilNx"
+        },
+        {
+            "nome": "Julie Smith",
+            "email": "robincronindvm@test.com",
+            "password": "Test;123",
+            "administrador": "true",
+            "_id": "QaZHSZtJ5AOpSxOk"
+        },
+        {
+            "nome": "Frances Ondricka",
+            "email": "francesondricka@test.com",
+            "password": "Test;123",
+            "administrador": "false",
+            "_id": "zwaMBkwVNlqAkYjB"
+        },
+        {
+            "nome": "Mr. Courtney Kerluke",
+            "email": "mr.courtneykerluke@test.com",
+            "password": "Test;123",
+            "administrador": "true",
+            "_id": "sGMbdKGm0vvl9vLj"
+        },
+        {
+            "nome": "Felicia Simonis",
+            "email": "feliciasimonis@test.com",
+            "password": "Test;123",
+            "administrador": "true",
+            "_id": "9GYLN988Ksqgseld"
+        },
+        {
+            "nome": "Chris Schamberger",
+            "email": "chrisschamberger@test.com",
+            "password": "Test;123",
+            "administrador": "false",
+            "_id": "Fq9VsvLfLzDj7IVZ"
+        },
+        {
+            "nome": "Faye Greenfelder",
+            "email": "fayegreenfelder@test.com",
+            "password": "Test;123",
+            "administrador": "true",
+            "_id": "O3rSep1QAeckVWLA"
+        },
+        {
+            "nome": "Delia Pouros",
+            "email": "deliapouros@test.com",
+            "password": "Test;123",
+            "administrador": "true",
+            "_id": "hX9EjeGzrjRx5co6"
+        },
+        {
+            "nome": "Gabriel Teste",
+            "email": "g.testeuser@gmail.com",
+            "password": "12345@",
+            "administrador": "false",
+            "_id": "VPl6W0x9svU6lqci"
+        },
+        {
+            "nome": "Gabriel Teste",
+            "email": "g.testeadmin@gmail.com",
+            "password": "12345@",
+            "administrador": "true",
+            "_id": "tHkma41lHTq6ixVu"
+        },
+        {
+            "nome": "Gabriel Teste",
+            "email": "gteste@gmail.com",
+            "password": "12345@",
+            "administrador": "true",
+            "_id": "uV5LZrCTz7HSK5U7"
+        },
+        {
+            "nome": "Tyrel Renner IV",
+            "email": "qa.mx5vpjyk6acz@teste.com",
+            "password": "194cE1JWPT",
+            "administrador": "false",
+            "_id": "kFqjlHMwQZqyVbF8"
+        },
+        {
+            "nome": "Kennedi Moen",
+            "email": "qa.mx5vpagokxmo@teste.com",
+            "password": "zNb611F2cC",
+            "administrador": "false",
+            "_id": "uboefUaRp4xcImTB"
+        },
+        {
+            "nome": "Haylee Hartmann",
+            "email": "qa.mx5vp8ygd5kq@teste.com",
+            "password": "9AsqxP4FOl",
+            "administrador": "false",
+            "_id": "xAEocGsbiP77r0WM"
+        },
+        {
+            "nome": "Ophelia Ruecker V",
+            "email": "qa.mx5vp8yekhxo@teste.com",
+            "password": "iNVLdiUK3f",
+            "administrador": "true",
+            "_id": "hbk3RBzGAPjP3Fr0"
+        },
+        {
+            "nome": "Clifton Hagenes",
+            "email": "qa.mx5vp6ncjdmr@teste.com",
+            "password": "Hb4O8shmwH",
+            "administrador": "true",
+            "_id": "i9s2Ql06ayvoUsHm"
+        },
+        {
+            "nome": "Giovanni Cronin",
+            "email": "qa.mx5vp556dlyw@teste.com",
+            "password": "KwQ11exfcZ",
+            "administrador": "true",
+            "_id": "a8WChYyhFWCc7Ljc"
+        },
+        {
+            "nome": "Gilberto Mills",
+            "email": "qa.mx5vp21g49ei@teste.com",
+            "password": "1nzeHAHsiT",
+            "administrador": "false",
+            "_id": "qrHe1yzEXcllaoM7"
+        },
+        {
+            "nome": "Mr. Keon Macejkovic-Bernier",
+            "email": "qa.mx5voyacmnkz@teste.com",
+            "password": "zteN7tRt7U",
+            "administrador": "true",
+            "_id": "A371BNZJQicNsnTx"
+        },
+        {
+            "nome": "Nigel Gibson",
+            "email": "qa.mx5vovuvi47k@teste.com",
+            "password": "_zynTWKKD3",
+            "administrador": "false",
+            "_id": "CgGrnYcQM21KMTrA"
+        },
+        {
+            "nome": "Delfina Hirthe",
+            "email": "qa.mx5vov1irfv8@teste.com",
+            "password": "7Jlfiy3kpC",
+            "administrador": "false",
+            "_id": "fW7JOAWwEfRyL32E"
+        },
+        {
+            "nome": "Jade Cruickshank MD",
+            "email": "qa.mx5voq3skbip@teste.com",
+            "password": "Y_1R409bbG",
+            "administrador": "false",
+            "_id": "l9CkpLTF16cr1sHQ"
+        },
+        {
+            "nome": "Paige Price",
+            "email": "qa.mx5voq187nee@teste.com",
+            "password": "oJNRJFiyte",
+            "administrador": "true",
+            "_id": "XNZnU7fh3Kg2J0jM"
+        },
+        {
+            "nome": "Hattie Champlin",
+            "email": "qa.mx5vopx4om1l@teste.com",
+            "password": "YjOO8vaSzY",
+            "administrador": "true",
+            "_id": "oKjQWmUQWgLTOoj9"
+        },
+        {
+            "nome": "Dr. Tyrese Stark",
+            "email": "qa.mx5vopua0gzn@teste.com",
+            "password": "bMRtFpggLZ",
+            "administrador": "false",
+            "_id": "jwe5rlIpCNSv5zMM"
+        },
+        {
+            "nome": "Naomi Hilll",
+            "email": "qa.mx5vopkdt9pp@teste.com",
+            "password": "DTEVBFFaYl",
+            "administrador": "false",
+            "_id": "AnkL8F6dCiP8qFUR"
+        },
+        {
+            "nome": "Dr. Wilson Mante",
+            "email": "qa.mx5vophwhvs2@teste.com",
+            "password": "WcXPBZVgO1",
+            "administrador": "false",
+            "_id": "GRLfy046tFRG68qt"
+        },
+        {
+            "nome": "Jaylan Baumbach",
+            "email": "qa.mx5vonqmjqxy@teste.com",
+            "password": "iAGlNaLKWD",
+            "administrador": "true",
+            "_id": "Ly6ZckQBGXv7Hynl"
+        },
+        {
+            "nome": "Erick Wehner-Veum II",
+            "email": "qa.mx5voniqzn8b@teste.com",
+            "password": "KVGqHgPqKc",
+            "administrador": "true",
+            "_id": "kdkEjX9lFWnDkgO8"
+        },
+        {
+            "nome": "Gerhard Bednar II",
+            "email": "qa.mx5vondda4vj@teste.com",
+            "password": "PWe9a67Ixn",
+            "administrador": "true",
+            "_id": "WZyLTAGTkZ24S83s"
+        },
+        {
+            "nome": "Beverly Mohr",
+            "email": "qa.mx5von8zhk72@teste.com",
+            "password": "QW5QXGNKHI",
+            "administrador": "true",
+            "_id": "smPWP1Rh5pduu82B"
+        },
+        {
+            "nome": "Jody Hartmann",
+            "email": "qa.mx5von3meqik@teste.com",
+            "password": "1ky3WNJCy_",
+            "administrador": "true",
+            "_id": "GlJjLKI94PaYuPGs"
+        },
+        {
+            "nome": "Nasir Kassulke-Von",
+            "email": "qa.mx5vomv5rer5@teste.com",
+            "password": "8IUSGzo6nU",
+            "administrador": "true",
+            "_id": "caphVECdmSZyDF5q"
+        },
+        {
+            "nome": "Colby Crona",
+            "email": "qa.mx5vol34quta@teste.com",
+            "password": "3wOYDoALe9",
+            "administrador": "false",
+            "_id": "fWP3ejm4zbeSQrQb"
+        },
+        {
+            "nome": "Marc Considine",
+            "email": "qa.mx5vokzgnamx@teste.com",
+            "password": "LRFkJxhQ4T",
+            "administrador": "false",
+            "_id": "G90noGyJbMiicWQE"
+        },
+        {
+            "nome": "Francisca Fahey",
+            "email": "qa.mx5voj5d4pxi@teste.com",
+            "password": "XfaMnx6qX3",
+            "administrador": "true",
+            "_id": "NMjee1LmgzrdcQ1S"
+        },
+        {
+            "nome": "Jairo Stroman",
+            "email": "qa.mx5voizzqape@teste.com",
+            "password": "dQd8ycNeaN",
+            "administrador": "true",
+            "_id": "QKza5ks5OXiL140j"
+        },
+        {
+            "nome": "Jennifer Medhurst DDS",
+            "email": "qa.mx5voiozkjvm@teste.com",
+            "password": "LhM5InWNCZ",
+            "administrador": "true",
+            "_id": "iKNpbxgeJlgwynmN"
+        },
+        {
+            "nome": "Oswald Ruecker",
+            "email": "qa.mx5voidfduoq@teste.com",
+            "password": "dR4G_oMV3e",
+            "administrador": "true",
+            "_id": "IQY5dlaADOSDm5Ua"
+        },
+        {
+            "nome": "Johnnie Reichert",
+            "email": "mina.heidenreich@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "Pk5MvODIN9ZwJCSM"
+        },
+        {
+            "nome": "Rob Howe I",
+            "email": "nannie.jerde@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "RHQC2vF6RJPqNOfZ"
+        },
+        {
+            "nome": "Eli Ledner",
+            "email": "reynaldo.davis@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "h5wPQtcLWFg8DxzN"
+        },
+        {
+            "nome": "nome cliente",
+            "email": "email@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "vfhqH0wg4vOdjpe6"
+        },
+        {
+            "nome": "QA Esteira MONITOR_27",
+            "email": "qa.mx5ql9kk2@esteira.dev",
+            "password": "Qa#emuycupsx9",
+            "administrador": "true",
+            "_id": "XSwRxJhpRasSfFKa"
+        },
+        {
+            "nome": "QA Esteira TECLADO_MEC",
+            "email": "qa.mx5ql9az1@esteira.dev",
+            "password": "Qa#ypgmouxkx9",
+            "administrador": "true",
+            "_id": "LRI196HmSSZMaBll"
+        },
+        {
+            "nome": "QA Esteira FONE_BT",
+            "email": "qa.mx5ql8x10@esteira.dev",
+            "password": "Qa#oa70jzl0x9",
+            "administrador": "true",
+            "_id": "l5ML9LN7lxyBh44n"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
