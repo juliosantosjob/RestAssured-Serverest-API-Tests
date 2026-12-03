@@ -1,0 +1,20 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.52, rate_limit;st=ok;dur=0.45, schema;st=ok;dur=0.26, rules;st=ok;dur=1.43
+x-cloud-trace-context=59d1031e5623c33c6c6344ff872ce133
+date=Thu, 03 Dec 2026 14:21:36 GMT
+server=Google Frontend
+Content-Length=289
+Body: {
+    "message": "Login realizado com sucesso",
+    "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImRvcnNleS5tYXJ2aW5AeWFob28uY29tIiwicGFzc3dvcmQiOiIwenh5eXJrb3JqYjNkIiwiaWF0IjoxNzk2MzA3Njk2LCJleHAiOjE3OTYzMDgyOTZ9.oeCTAfOn0LVeQB-xJ5LqW6E8S-YZuFrkEAjhVBjtikY"
+}
