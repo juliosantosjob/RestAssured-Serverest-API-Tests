@@ -1,0 +1,497 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.12, rate_limit;st=ok;dur=0.08, schema;st=ok;dur=0.12, read;st=ok;dur=0.76
+x-cloud-trace-context=1aba4cd2f8bd22599be95be5da9ac0e4
+date=Fri, 04 Dec 2026 10:04:47 GMT
+server=Google Frontend
+Content-Length=16297
+Body: {
+    "quantidade": 68,
+    "usuarios": [
+        {
+            "nome": "Queen",
+            "email": "santiago.howell@gmail.com",
+            "password": "4azmgr7hwwl",
+            "administrador": "true",
+            "_id": "8AePti0j8dfUpyWB"
+        },
+        {
+            "nome": "Usuario QA 1796377172390",
+            "email": "usuario.1796377172390.94406@qa.com.br",
+            "password": "Senha@94406",
+            "administrador": "true",
+            "_id": "Z3NwSaTVMuMihUk2"
+        },
+        {
+            "nome": "Usuario QA 1796377171131",
+            "email": "usuario.1796377171131.7357@qa.com.br",
+            "password": "Senha@7357",
+            "administrador": "true",
+            "_id": "aWzLDFbEABxGcfkj"
+        },
+        {
+            "nome": "Usuario QA 1796377168953",
+            "email": "usuario.1796377168953.34388@qa.com.br",
+            "password": "Senha@34388",
+            "administrador": "true",
+            "_id": "exIUU4cLlNq9CXL0"
+        },
+        {
+            "nome": "Usuario QA 1796377167178",
+            "email": "usuario.1796377167178.28345@qa.com.br",
+            "password": "Senha@28345",
+            "administrador": "true",
+            "_id": "2z8MUpXtIXNpVTYx"
+        },
+        {
+            "nome": "Usuario QA 1796377130773",
+            "email": "usuario.1796377130773.15310@qa.com.br",
+            "password": "Senha@15310",
+            "administrador": "true",
+            "_id": "7GnZRfH9XwitDBpH"
+        },
+        {
+            "nome": "Usuario QA 1796377129021",
+            "email": "usuario.1796377129021.71627@qa.com.br",
+            "password": "Senha@71627",
+            "administrador": "true",
+            "_id": "RzvJeboiA2iiDgZs"
+        },
+        {
+            "nome": "Usuario QA 1796377127705",
+            "email": "usuario.1796377127705.13414@qa.com.br",
+            "password": "Senha@13414",
+            "administrador": "true",
+            "_id": "q92GIbwWO9MTmdmE"
+        },
+        {
+            "nome": "Usuario QA 1796377009158",
+            "email": "usuario.1796377009158.14567@qa.com.br",
+            "password": "Senha@14567",
+            "administrador": "true",
+            "_id": "rOjx1shevvGpMpPn"
+        },
+        {
+            "nome": "Usuario QA 1796377008349",
+            "email": "usuario.1796377008349.95410@qa.com.br",
+            "password": "Senha@95410",
+            "administrador": "true",
+            "_id": "NjhHl3kW0nhKfetJ"
+        },
+        {
+            "nome": "Usuario QA 1796377007171",
+            "email": "usuario.1796377007171.62083@qa.com.br",
+            "password": "Senha@62083",
+            "administrador": "true",
+            "_id": "YF5OZReFnxzXhpti"
+        },
+        {
+            "nome": "Usuario QA 1796377006550",
+            "email": "usuario.1796377006550.54912@qa.com.br",
+            "password": "Senha@54912",
+            "administrador": "true",
+            "_id": "HV8k5mQFAvJrjRMI"
+        },
+        {
+            "nome": "Usuario QA 1796377005407",
+            "email": "usuario.1796377005407.25720@qa.com.br",
+            "password": "Senha@25720",
+            "administrador": "true",
+            "_id": "qxFbGRVrcDyD73X9"
+        },
+        {
+            "nome": "Usuario QA 1796377004847",
+            "email": "usuario.1796377004847.85187@qa.com.br",
+            "password": "Senha@85187",
+            "administrador": "true",
+            "_id": "tx5BSzqqqo1DsUw6"
+        },
+        {
+            "nome": "Usuario QA 1796377003919",
+            "email": "usuario.1796377003919.17600@qa.com.br",
+            "password": "Senha@17600",
+            "administrador": "true",
+            "_id": "wFGsIFHZtWDYNWBe"
+        },
+        {
+            "nome": "Usuario QA 1796377003311",
+            "email": "usuario.1796377003311.81298@qa.com.br",
+            "password": "Senha@81298",
+            "administrador": "true",
+            "_id": "yY0FrDy2GB0g7cmy"
+        },
+        {
+            "nome": "Usuario QA 1796376991792",
+            "email": "usuario.1796376991792.96408@qa.com.br",
+            "password": "Senha@96408",
+            "administrador": "true",
+            "_id": "EZGdS9oir2KSQbxK"
+        },
+        {
+            "nome": "Usuario QA 1796376989973",
+            "email": "usuario.1796376989973.9724@qa.com.br",
+            "password": "Senha@9724",
+            "administrador": "true",
+            "_id": "3bmIS0GZRp6ZbNMd"
+        },
+        {
+            "nome": "Usuario QA 1796376989348",
+            "email": "usuario.1796376989348.46474@qa.com.br",
+            "password": "Senha@46474",
+            "administrador": "true",
+            "_id": "a5TPtIT44y9Zk8qD"
+        },
+        {
+            "nome": "Usuario QA 1796376988199",
+            "email": "usuario.1796376988199.71093@qa.com.br",
+            "password": "Senha@71093",
+            "administrador": "true",
+            "_id": "dM83KGFSRQ2AVjot"
+        },
+        {
+            "nome": "Usuario QA 1796376987422",
+            "email": "usuario.1796376987422.20238@qa.com.br",
+            "password": "Senha@20238",
+            "administrador": "true",
+            "_id": "entj1Gu6bZWPvqUl"
+        },
+        {
+            "nome": "Usuario QA 1796376986816",
+            "email": "usuario.1796376986816.45@qa.com.br",
+            "password": "Senha@45",
+            "administrador": "true",
+            "_id": "QqSq8guTsmyBPnNE"
+        },
+        {
+            "nome": "Usuario QA 1796375849943",
+            "email": "usuario.1796375849943.9516@qa.com.br",
+            "password": "Senha@9516",
+            "administrador": "true",
+            "_id": "XxDOLcEKq7BpKd6V"
+        },
+        {
+            "nome": "Usuario QA 1796375848778",
+            "email": "usuario.1796375848778.8896@qa.com.br",
+            "password": "Senha@8896",
+            "administrador": "true",
+            "_id": "klL9qpBR6PKV5LGF"
+        },
+        {
+            "nome": "Usuario QA 1796375832845",
+            "email": "usuario.1796375832845.4961@qa.com.br",
+            "password": "Senha@4961",
+            "administrador": "true",
+            "_id": "U9LztyWpugEYIsDb"
+        },
+        {
+            "nome": "Usuario QA 1796375832267",
+            "email": "usuario.1796375832267.1736@qa.com.br",
+            "password": "Senha@1736",
+            "administrador": "true",
+            "_id": "5gs42eqGbV47YKFc"
+        },
+        {
+            "nome": "Usuario QA 1796375813699",
+            "email": "usuario.1796375813699.4009@qa.com.br",
+            "password": "Senha@4009",
+            "administrador": "true",
+            "_id": "3xtmkMVHFsCrqVAw"
+        },
+        {
+            "nome": "Usuario QA 1796375773175",
+            "email": "usuario.1796375773175.1346@qa.com.br",
+            "password": "Senha@1346",
+            "administrador": "true",
+            "_id": "JlPVPj4FoUJsLUob"
+        },
+        {
+            "nome": "Usuario QA 1796375773092",
+            "email": "usuario.1796375773092.3402@qa.com.br",
+            "password": "Senha@3402",
+            "administrador": "true",
+            "_id": "Ex0wzrh1n1GYGCag"
+        },
+        {
+            "nome": "Usuario QA 1796375736975",
+            "email": "usuario.1796375736975.594@qa.com.br",
+            "password": "Senha@594",
+            "administrador": "true",
+            "_id": "TULB2IWe2zevMesp"
+        },
+        {
+            "nome": "Usuario QA 1796375696306",
+            "email": "usuario.1796375696306.85535@qa.com.br",
+            "password": "Senha@85535",
+            "administrador": "true",
+            "_id": "uziM3oFWqMDSuMuY"
+        },
+        {
+            "nome": "Usuario QA 1796375676360",
+            "email": "usuario.1796375676360.48065@qa.com.br",
+            "password": "Senha@48065",
+            "administrador": "true",
+            "_id": "45MhqJuvbrVuAAyB"
+        },
+        {
+            "nome": "Usuario QA 1796375674567",
+            "email": "usuario.1796375674567.15415@qa.com.br",
+            "password": "Senha@15415",
+            "administrador": "true",
+            "_id": "hh0OHjJLNGVC5zdn"
+        },
+        {
+            "nome": "Usuario QA 1796375671516",
+            "email": "usuario.1796375671516.25555@qa.com.br",
+            "password": "Senha@25555",
+            "administrador": "true",
+            "_id": "YaxVCc8payyujdV7"
+        },
+        {
+            "nome": "Usuario QA 1796375668928",
+            "email": "usuario.1796375668928.92895@qa.com.br",
+            "password": "Senha@92895",
+            "administrador": "true",
+            "_id": "OjQVZLGD4haJTUuJ"
+        },
+        {
+            "nome": "Usuario QA 1796375641027",
+            "email": "usuario.1796375641027.98222@qa.com.br",
+            "password": "Senha@98222",
+            "administrador": "true",
+            "_id": "BppTFQTgXaneETgJ"
+        },
+        {
+            "nome": "Usuario QA 1796375636138",
+            "email": "usuario.1796375636138.96105@qa.com.br",
+            "password": "Senha@96105",
+            "administrador": "true",
+            "_id": "2FK1OT2ivCYqhtFA"
+        },
+        {
+            "nome": "Usuario QA 1796375633793",
+            "email": "usuario.1796375633793.41257@qa.com.br",
+            "password": "Senha@41257",
+            "administrador": "true",
+            "_id": "G4ZAogu4hOHtKJv1"
+        },
+        {
+            "nome": "Usuario QA 1796375632105",
+            "email": "usuario.1796375632105.30163@qa.com.br",
+            "password": "Senha@30163",
+            "administrador": "true",
+            "_id": "RkN6x9xbGlDYHjRU"
+        },
+        {
+            "nome": "Usuario QA 1796375607591",
+            "email": "usuario.1796375607591.11382@qa.com.br",
+            "password": "Senha@11382",
+            "administrador": "true",
+            "_id": "GtQBMAFZqc4oIaCE"
+        },
+        {
+            "nome": "Usuario QA 1796375540359",
+            "email": "usuario.1796375540359.61397@qa.com.br",
+            "password": "Senha@61397",
+            "administrador": "true",
+            "_id": "zRYH0kVwHeoZrnmy"
+        },
+        {
+            "nome": "Usuario QA 1796375539690",
+            "email": "usuario.1796375539690.80441@qa.com.br",
+            "password": "Senha@80441",
+            "administrador": "true",
+            "_id": "j2msu7hRMEldlPoX"
+        },
+        {
+            "nome": "Usuario QA 1796375538152",
+            "email": "usuario.1796375538152.70109@qa.com.br",
+            "password": "Senha@70109",
+            "administrador": "true",
+            "_id": "XXKzpNUzVIPuzvOl"
+        },
+        {
+            "nome": "Usuario QA 1796375537446",
+            "email": "usuario.1796375537446.16217@qa.com.br",
+            "password": "Senha@16217",
+            "administrador": "true",
+            "_id": "LjKL6lPLRfEhRbZa"
+        },
+        {
+            "nome": "Usuario QA 1796375523620",
+            "email": "usuario.1796375523620.34101@qa.com.br",
+            "password": "Senha@34101",
+            "administrador": "true",
+            "_id": "Cc1P98Z8guxXO8MP"
+        },
+        {
+            "nome": "Usuario QA 1796375522759",
+            "email": "usuario.1796375522759.3741@qa.com.br",
+            "password": "Senha@3741",
+            "administrador": "true",
+            "_id": "B7xVlxAaQicjago2"
+        },
+        {
+            "nome": "Usuario QA 1796375519637",
+            "email": "usuario.1796375519637.93996@qa.com.br",
+            "password": "Senha@93996",
+            "administrador": "true",
+            "_id": "l9JCs80eb8wfeUld"
+        },
+        {
+            "nome": "Usuario QA 1796375519636",
+            "email": "usuario.1796375519636.86688@qa.com.br",
+            "password": "Senha@86688",
+            "administrador": "true",
+            "_id": "QCVjdLqzt6OOvQpa"
+        },
+        {
+            "nome": "Usuario QA 1796375519027",
+            "email": "usuario.1796375519027.96620@qa.com.br",
+            "password": "Senha@96620",
+            "administrador": "true",
+            "_id": "yfyh3eDzv7oNEkzI"
+        },
+        {
+            "nome": "Usuario QA 1796375518851",
+            "email": "usuario.1796375518851.55573@qa.com.br",
+            "password": "Senha@55573",
+            "administrador": "true",
+            "_id": "FJXEqh2pSkNL3Fpa"
+        },
+        {
+            "nome": "Usuario QA 1796375518227",
+            "email": "usuario.1796375518227.52393@qa.com.br",
+            "password": "Senha@52393",
+            "administrador": "true",
+            "_id": "NEUvzzUmlZHpweVJ"
+        },
+        {
+            "nome": "Usuario QA 1796375504948",
+            "email": "usuario.1796375504948.29575@qa.com.br",
+            "password": "Senha@29575",
+            "administrador": "true",
+            "_id": "ZTVMNYNAIxCCtC1z"
+        },
+        {
+            "nome": "Usuario QA 1796375503039",
+            "email": "usuario.1796375503039.29152@qa.com.br",
+            "password": "Senha@29152",
+            "administrador": "true",
+            "_id": "rg34PRCoooB2w350"
+        },
+        {
+            "nome": "Usuario QA 1796375502409",
+            "email": "usuario.1796375502409.14398@qa.com.br",
+            "password": "Senha@14398",
+            "administrador": "true",
+            "_id": "LEjgqV21EnLuPPhZ"
+        },
+        {
+            "nome": "Tula Haley",
+            "email": "beata.rosenbaum@yahoo.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "9JCmJI3lXDOybyLQ"
+        },
+        {
+            "nome": "Florencio Crooks",
+            "email": "willie.anderson@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "7bDbonkQWuG7cPL9"
+        },
+        {
+            "nome": "Loris Kilback",
+            "email": "efren.altenwerth@yahoo.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "CAoPgfTcAT4En6aZ"
+        },
+        {
+            "nome": "Jani Yost",
+            "email": "regan.kuhic@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "3u2ZskQ5tb51ItBG"
+        },
+        {
+            "nome": "Candyce Orn IV",
+            "email": "ashlea.gerlach@yahoo.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "aqczwUxVl1TKwmYO"
+        },
+        {
+            "nome": "Hipolito Thompson IV",
+            "email": "ngan.hauck@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "SonKZZpoCjx7AhX3"
+        },
+        {
+            "nome": "Mrs. Stanton Walter",
+            "email": "winston.douglas@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "rTThGFQDfsDRmZj6"
+        },
+        {
+            "nome": "Bradly Bogisich PhD",
+            "email": "ina.purdy@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "gwEtBehT9NqIBiH1"
+        },
+        {
+            "nome": "Mariam Bartell",
+            "email": "whitney.dubuque@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "8UleMxMVm9gatK4G"
+        },
+        {
+            "nome": "Ms. Clint Stracke",
+            "email": "alta.fisher@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "z4GLXmTH0YeefwWs"
+        },
+        {
+            "nome": "Kevin Baumbach DVM",
+            "email": "brooks.green@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "BPuhRdEZ7uyj7j7Y"
+        },
+        {
+            "nome": "Gina Reichert",
+            "email": "andy.zboncak@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "qZUOcOr2hBgLMoja"
+        },
+        {
+            "nome": "Celeste Keeling",
+            "email": "juan.cruickshank@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "7BI7pBDTmDriKhSo"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
