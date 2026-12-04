@@ -1,0 +1,23 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.10, rate_limit;st=ok;dur=0.07, schema;st=ok;dur=0.07, read;st=ok;dur=0.15
+x-cloud-trace-context=8f7d2fd19b226e0ab35b81984787c3b6
+date=Fri, 04 Dec 2026 20:14:29 GMT
+server=Google Frontend
+Content-Length=150
+Body: {
+    "nome": "Lenny",
+    "email": "greg.waters@yahoo.com",
+    "password": "uhnznhdzo",
+    "administrador": "true",
+    "_id": "CLhEvQwfTnf7AuGp"
+}
