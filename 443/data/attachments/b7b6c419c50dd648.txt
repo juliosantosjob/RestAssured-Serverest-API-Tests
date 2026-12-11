@@ -1,0 +1,23 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.09, rate_limit;st=ok;dur=0.07, schema;st=ok;dur=0.10, read;st=ok;dur=0.20
+x-cloud-trace-context=f055c26b4a2e8710b75440a9a221aa4d
+date=Fri, 11 Dec 2026 05:11:50 GMT
+server=Google Frontend
+Content-Length=151
+Body: {
+    "nome": "Alfredo",
+    "email": "billi.boyle@yahoo.com",
+    "password": "g5yju7dd",
+    "administrador": "true",
+    "_id": "gxBs0Yxqqt166m4D"
+}
