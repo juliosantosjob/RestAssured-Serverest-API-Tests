@@ -1,0 +1,20 @@
+Status Code: 201
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.37, rate_limit;st=ok;dur=0.07, schema;st=ok;dur=0.20, rules;st=ok;dur=1.31
+x-cloud-trace-context=c57478743c9de9ad33eae3fbb8bb4d8d
+date=Sat, 12 Dec 2026 04:59:37 GMT
+server=Google Frontend
+Content-Length=82
+Body: {
+    "message": "Cadastro realizado com sucesso",
+    "_id": "by8JtACWronK1WCZ"
+}
