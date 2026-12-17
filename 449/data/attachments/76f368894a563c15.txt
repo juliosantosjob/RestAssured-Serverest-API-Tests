@@ -1,0 +1,23 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.09, rate_limit;st=ok;dur=0.07, schema;st=ok;dur=0.12, read;st=ok;dur=0.21
+x-cloud-trace-context=e2c78ff0d923f74c070389362cdd23ec
+date=Thu, 17 Dec 2026 23:18:58 GMT
+server=Google Frontend
+Content-Length=151
+Body: {
+    "nome": "Nakia",
+    "email": "saran.roberts@yahoo.com",
+    "password": "j3rok0cn",
+    "administrador": "true",
+    "_id": "AXbMGDh4B0ERrjJR"
+}
