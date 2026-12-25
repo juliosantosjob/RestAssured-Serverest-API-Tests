@@ -1,0 +1,23 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.15, rate_limit;st=ok;dur=0.08, schema;st=ok;dur=0.31, read;st=ok;dur=0.34
+x-cloud-trace-context=b24d09b184eb8e38b0b32f090ee56c2b
+date=Fri, 25 Dec 2026 23:40:43 GMT
+server=Google Frontend
+Content-Length=151
+Body: {
+    "nome": "Rufus",
+    "email": "vanessa.beer@gmail.com",
+    "password": "ed2guzb9x",
+    "administrador": "true",
+    "_id": "v3nHEMryTIWOKGFl"
+}
