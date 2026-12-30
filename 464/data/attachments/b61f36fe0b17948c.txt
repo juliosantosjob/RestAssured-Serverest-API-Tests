@@ -1,0 +1,1435 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.16, rate_limit;st=ok;dur=0.07, schema;st=ok;dur=0.06, read;st=ok;dur=1.07
+x-cloud-trace-context=316438b522270facee622f35288c74b7
+date=Wed, 30 Dec 2026 18:58:56 GMT
+server=Google Frontend
+Content-Length=46384
+Body: {
+    "quantidade": 202,
+    "usuarios": [
+        {
+            "nome": "Joana",
+            "email": "joana84@example.com",
+            "password": "I5P6kOgI2C",
+            "administrador": "true",
+            "_id": "xH6I2dSqwaRs2NWm"
+        },
+        {
+            "nome": "Penelope",
+            "email": "wilson.glover@hotmail.com",
+            "password": "b5jei4gk0aiq5hn",
+            "administrador": "true",
+            "_id": "DxpQenzO56HQzvdo"
+        },
+        {
+            "nome": "Iris Hudson",
+            "email": "Rodney.Littel16@hotmail.com",
+            "password": "3UTSDOvX8rBtOml",
+            "administrador": "true",
+            "_id": "EDihZHJYtI7vbeHs"
+        },
+        {
+            "nome": "Henri Beahan",
+            "email": "Eugenia54@gmail.com",
+            "password": "U_QWynrVcwZhwxK",
+            "administrador": "true",
+            "_id": "o3O33lvabXpXmHZP"
+        },
+        {
+            "nome": "Usuario Base 1798656511858",
+            "email": "usuario_base_1798656511858@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "KGZXDHNRZ6KBXp8n"
+        },
+        {
+            "nome": "Usuario Auto 1798656509235",
+            "email": "usuario_1798656509235@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "k1BSRPM1zweH8mOH"
+        },
+        {
+            "nome": "User Duplicado 1798656490557",
+            "email": "duplicado_1798656490557@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "Nzh1yv1cRvg2Nxih"
+        },
+        {
+            "nome": "Usuario Base 1798656484470",
+            "email": "usuario_base_1798656484470@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "FzccKmgEFlNhUcF7"
+        },
+        {
+            "nome": "Usuario Auto 1798656483746",
+            "email": "usuario_1798656483746@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "cLzCGw4UrcOhs0qU"
+        },
+        {
+            "nome": "User Duplicado 1798656472592",
+            "email": "duplicado_1798656472592@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "6OAmisZ8yczmWNnK"
+        },
+        {
+            "nome": "Admin Auto 1798656468410",
+            "email": "admin_1798656468410@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "DIq2wsUo0j4BWv6R"
+        },
+        {
+            "nome": "Usuario Base 1798656212486",
+            "email": "usuario_base_1798656212486@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "cVpoTMPPoQl5oH7J"
+        },
+        {
+            "nome": "Usuario Auto 1798656209700",
+            "email": "usuario_1798656209700@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "1suNag5nj7zYXjU6"
+        },
+        {
+            "nome": "User Duplicado 1798656188172",
+            "email": "duplicado_1798656188172@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "y9GnBCKFcmwxlW9T"
+        },
+        {
+            "nome": "Usuario Base 1798656181485",
+            "email": "usuario_base_1798656181485@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "vMRGkG0f91LF4UZ0"
+        },
+        {
+            "nome": "Usuario Auto 1798656180359",
+            "email": "usuario_1798656180359@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "U1EqKb2FTLwENSpf"
+        },
+        {
+            "nome": "User Duplicado 1798656167415",
+            "email": "duplicado_1798656167415@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "WI6cmHL5K0hQ6Ihe"
+        },
+        {
+            "nome": "Admin Auto 1798656159829",
+            "email": "admin_1798656159829@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "pbYpqN1i5javo5G6"
+        },
+        {
+            "nome": "Turner Kulas",
+            "email": "qa.myagqgciyuis@teste.com",
+            "password": "lshmwXRoT6",
+            "administrador": "false",
+            "_id": "pkvpeq3JYqBrU3A2"
+        },
+        {
+            "nome": "Sheridan Moore",
+            "email": "qa.myagq6zkdspp@teste.com",
+            "password": "1RSNMicw_G",
+            "administrador": "false",
+            "_id": "leVBo0qWAzGQbLVf"
+        },
+        {
+            "nome": "Dr. Casimer Tromp",
+            "email": "qa.myagq58it3cn@teste.com",
+            "password": "NyVPlkjHhG",
+            "administrador": "false",
+            "_id": "5YADoArW22xHN4K9"
+        },
+        {
+            "nome": "Mr. Sylvester Kuhn",
+            "email": "qa.myagq58fiksi@teste.com",
+            "password": "OU8Dee_6wW",
+            "administrador": "true",
+            "_id": "SYqrTycSFnPUrv78"
+        },
+        {
+            "nome": "Karli Rohan",
+            "email": "qa.myagq2j38tz0@teste.com",
+            "password": "PvLwnSbm8U",
+            "administrador": "true",
+            "_id": "56W8UlO6KpZzjPbm"
+        },
+        {
+            "nome": "Fiona Hansen",
+            "email": "qa.myagq0nfafti@teste.com",
+            "password": "NwRg73nVuq",
+            "administrador": "true",
+            "_id": "VsXrgYKUlNTaboel"
+        },
+        {
+            "nome": "Mr. Ronny Kozey",
+            "email": "qa.myagpx57zcaa@teste.com",
+            "password": "k78AbMTFfV",
+            "administrador": "false",
+            "_id": "xZvQ8ik8NIURdewx"
+        },
+        {
+            "nome": "Toney McClure",
+            "email": "qa.myagptag8oax@teste.com",
+            "password": "NRxLdl87JZ",
+            "administrador": "true",
+            "_id": "fkKFTgzIv9a1KnXN"
+        },
+        {
+            "nome": "Bailee Connelly",
+            "email": "qa.myagpqkocyb1@teste.com",
+            "password": "qiIrcrXGnW",
+            "administrador": "false",
+            "_id": "nQRL8kCiABYd0fId"
+        },
+        {
+            "nome": "Jameson Hudson V",
+            "email": "qa.myagppmpskt6@teste.com",
+            "password": "CFl2iHKhuF",
+            "administrador": "false",
+            "_id": "Z6y33Rw9fLAe0ekg"
+        },
+        {
+            "nome": "Amie Reichert",
+            "email": "qa.myagpimfrebj@teste.com",
+            "password": "CFGolIgdec",
+            "administrador": "false",
+            "_id": "qAV3fE3yEJIMvwdw"
+        },
+        {
+            "nome": "Alicia Predovic",
+            "email": "qa.myagpii4zxys@teste.com",
+            "password": "LRDp5LWiBa",
+            "administrador": "true",
+            "_id": "S91lCzMJcS8IJKfS"
+        },
+        {
+            "nome": "Felton Brown",
+            "email": "qa.myagpiauwggd@teste.com",
+            "password": "JHuJBWvjQN",
+            "administrador": "true",
+            "_id": "dWM2iBLMaA8iL0fD"
+        },
+        {
+            "nome": "Mr. Titus Vandervort",
+            "email": "qa.myagpi5vntlc@teste.com",
+            "password": "I3IQAeftyk",
+            "administrador": "false",
+            "_id": "7VcO1Th5Y4MJmcOD"
+        },
+        {
+            "nome": "Ezra Turcotte",
+            "email": "qa.myagphq4tcjg@teste.com",
+            "password": "1gPWJp6DD9",
+            "administrador": "false",
+            "_id": "galxCal9IUT0E6ra"
+        },
+        {
+            "nome": "Fausto Carter",
+            "email": "qa.myagphmj8lqg@teste.com",
+            "password": "lV3WyeuZnU",
+            "administrador": "false",
+            "_id": "DwQt8my7pzMiL6xf"
+        },
+        {
+            "nome": "Reanna Weissnat-Rippin",
+            "email": "qa.myagpfizxpv2@teste.com",
+            "password": "Ehv4eMAnhb",
+            "administrador": "true",
+            "_id": "ENyOPjx9hAqrUD1w"
+        },
+        {
+            "nome": "Dr. Mariam Bergnaum",
+            "email": "qa.myagpf5hbyrq@teste.com",
+            "password": "5foubRa1jE",
+            "administrador": "true",
+            "_id": "XKrHR1vLFj4BnqZA"
+        },
+        {
+            "nome": "Lena Kozey PhD",
+            "email": "qa.myagpevbokes@teste.com",
+            "password": "cNqnIX3WEa",
+            "administrador": "true",
+            "_id": "PGpEn4xRelmO7csU"
+        },
+        {
+            "nome": "Dashawn Johns",
+            "email": "qa.myagpeo76dce@teste.com",
+            "password": "krz_Vd6T_q",
+            "administrador": "true",
+            "_id": "zXntrKUAdbK9uIXn"
+        },
+        {
+            "nome": "Dr. Vida Macejkovic",
+            "email": "qa.myagpef4pnjs@teste.com",
+            "password": "YzQDFXjFLf",
+            "administrador": "true",
+            "_id": "YCma3UMaVpK2YzIl"
+        },
+        {
+            "nome": "Elliott Jones",
+            "email": "qa.myagpe2dncex@teste.com",
+            "password": "iJE7sO0O_U",
+            "administrador": "true",
+            "_id": "wKq0iaoc35drYlhf"
+        },
+        {
+            "nome": "Donavon Zemlak",
+            "email": "qa.myagpc2nxea7@teste.com",
+            "password": "lfchqWR1Qe",
+            "administrador": "false",
+            "_id": "fcOp8WoxlOpEPb8O"
+        },
+        {
+            "nome": "Modesta Wilkinson",
+            "email": "qa.myagpbx4x7yq@teste.com",
+            "password": "cZ7KZSp6lE",
+            "administrador": "false",
+            "_id": "onyqxkOCN1DnujmK"
+        },
+        {
+            "nome": "Seth Veum",
+            "email": "qa.myagp9sf8ppn@teste.com",
+            "password": "9LQDal3nyN",
+            "administrador": "true",
+            "_id": "XmLOwUfM15Z1cbnP"
+        },
+        {
+            "nome": "Caden Rempel",
+            "email": "qa.myagp9iifn8v@teste.com",
+            "password": "qr3AoJWdAa",
+            "administrador": "true",
+            "_id": "h0wg9pFUJRR6o9ZX"
+        },
+        {
+            "nome": "Raphaelle Cremin",
+            "email": "qa.myagp8zkw5mg@teste.com",
+            "password": "Zzajiea6fn",
+            "administrador": "true",
+            "_id": "SuHZ6QtawRRSoFAk"
+        },
+        {
+            "nome": "Brooks Macejkovic",
+            "email": "qa.myagp8gftfzm@teste.com",
+            "password": "qdy0FjTGm9",
+            "administrador": "true",
+            "_id": "oAKTkmBDazO8GarE"
+        },
+        {
+            "nome": "Usuario Base 1798654780263",
+            "email": "usuario_base_1798654780263@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "YMfGhGdVAK9HwqqX"
+        },
+        {
+            "nome": "User Duplicado 1798654768486",
+            "email": "duplicado_1798654768486@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "UUtz67956sjTauyd"
+        },
+        {
+            "nome": "Usuario Base 1798654761499",
+            "email": "usuario_base_1798654761499@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "UlHzFZr9MYcxgHdm"
+        },
+        {
+            "nome": "User Duplicado 1798654755123",
+            "email": "duplicado_1798654755123@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "lKhCHj2Lm0EwUFzx"
+        },
+        {
+            "nome": "Admin Auto 1798654750552",
+            "email": "admin_1798654750552@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "KRJOGW1JSOFLbzYV"
+        },
+        {
+            "nome": "Admin Auto 1798654692057",
+            "email": "admin_1798654692057@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "DxanlRMsxD8hDyBw"
+        },
+        {
+            "nome": "Nome Atualizado pela Suite",
+            "email": "qa.portfolio.1798654597333@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "tN5WdYRCCLB1NFbw"
+        },
+        {
+            "nome": "QA Portfolio 1798654596653",
+            "email": "qa.portfolio.1798654596653@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "6Wyxexfcq4bj9K39"
+        },
+        {
+            "nome": "QA Portfolio 1798654596470",
+            "email": "qa.portfolio.1798654596470@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "6gKP0dr8e27kApe3"
+        },
+        {
+            "nome": "QA Portfolio 1798654596030",
+            "email": "qa.portfolio.1798654596030@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "zkp1zc81H2JeaMyT"
+        },
+        {
+            "nome": "QA Portfolio 1798654596318",
+            "email": "qa.portfolio.1798654596318@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "awok7GHLugyNR6vp"
+        },
+        {
+            "nome": "QA Portfolio 1798654595586",
+            "email": "qa.portfolio.1798654595586@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "xjfG2LW4ZP09IJYF"
+        },
+        {
+            "nome": "QA Portfolio 1798654595817",
+            "email": "qa.portfolio.1798654595817@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "zIYGMtEeFJ5POtM3"
+        },
+        {
+            "nome": "QA Portfolio 1798654596059",
+            "email": "qa.portfolio.1798654596059@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "oIpYhtKJ50m0B0tJ"
+        },
+        {
+            "nome": "QA Portfolio 1798654595392",
+            "email": "qa.portfolio.1798654595392@teste.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "PXMrlFEBekKbpM3b"
+        },
+        {
+            "nome": "User Comum",
+            "email": "user_comum_1798654515522@qa.com",
+            "password": "123",
+            "administrador": "false",
+            "_id": "uf25K98LqoUxygQn"
+        },
+        {
+            "nome": "Maria Eduarda",
+            "email": "mariaeduarda_albuquerque60@example.com",
+            "password": "9AmUf6gz6i",
+            "administrador": "true",
+            "_id": "fJ7ooNWjAmq8VpKV"
+        },
+        {
+            "nome": "Admin Auto 1798654340798",
+            "email": "admin_1798654340798@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "jprShlwiWnDv15LZ"
+        },
+        {
+            "nome": "Usuario Base 1798654187412",
+            "email": "usuario_base_1798654187412@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "0wDKb2mdM6wNVTES"
+        },
+        {
+            "nome": "Usuario Auto 1798654186098",
+            "email": "usuario_1798654186098@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "3CfBo1Ll71B1C7YQ"
+        },
+        {
+            "nome": "Usuario Auto 1798654178650",
+            "email": "usuario_1798654178650@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "ujJh4LBQk9CDqlxG"
+        },
+        {
+            "nome": "Usuario Base 1798654177219",
+            "email": "usuario_base_1798654177219@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "false",
+            "_id": "lfR0hqKyVhQL44I6"
+        },
+        {
+            "nome": "Admin Auto 1798654170811",
+            "email": "admin_1798654170811@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "mMRSJJuy3NNJoF8I"
+        },
+        {
+            "nome": "César",
+            "email": "cesar.carvalho@example.com",
+            "password": "Fm1AuuKOIu",
+            "administrador": "true",
+            "_id": "i9q8c3vYDuENLNl5"
+        },
+        {
+            "nome": "Maria Clara",
+            "email": "mariaclara27@example.com",
+            "password": "nfHQfqc6Q0",
+            "administrador": "true",
+            "_id": "mq6gXVQsO4fhTn2q"
+        },
+        {
+            "nome": "Guilherme",
+            "email": "guilherme50@example.com",
+            "password": "Vcos2hpTTv",
+            "administrador": "true",
+            "_id": "X3Gw1tQJkwGSMOK1"
+        },
+        {
+            "nome": "Admin Auto 1798654003212",
+            "email": "admin_1798654003212@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "UkqRyzgZIqdBW3gB"
+        },
+        {
+            "nome": "Théo",
+            "email": "theo14@example.com",
+            "password": "nSOIc9sShM",
+            "administrador": "true",
+            "_id": "6it6nujAlH1HAJy7"
+        },
+        {
+            "nome": "Laura",
+            "email": "laura49@example.com",
+            "password": "AO4COqGdS5",
+            "administrador": "true",
+            "_id": "gne3GLCW2hJwTESm"
+        },
+        {
+            "nome": "User Duplicado 1798653782121",
+            "email": "duplicado_1798653782121@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "ZyyJeCp8ke2Tg1nk"
+        },
+        {
+            "nome": "User Duplicado 1798653780486",
+            "email": "duplicado_1798653780486@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "DVtCdKjdp77yQFAX"
+        },
+        {
+            "nome": "Admin Auto 1798653776005",
+            "email": "admin_1798653776005@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "Vvo99T4Aujg50wsw"
+        },
+        {
+            "nome": "User Duplicado 1798653731914",
+            "email": "duplicado_1798653731914@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "bC6zPPGLikOxTJUw"
+        },
+        {
+            "nome": "User Duplicado 1798653730300",
+            "email": "duplicado_1798653730300@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "W4YeupWpdszczAWB"
+        },
+        {
+            "nome": "Admin Auto 1798653725607",
+            "email": "admin_1798653725607@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "SN68g9YTpCWkBYqC"
+        },
+        {
+            "nome": "Usuário Playwright",
+            "email": "playwright_1798653648144@mail.com",
+            "password": "123456",
+            "administrador": "true",
+            "_id": "spJYaCRVCmIRFl5k"
+        },
+        {
+            "nome": "Usuário Playwright",
+            "email": "playwright_1798653645757@mail.com",
+            "password": "123456",
+            "administrador": "true",
+            "_id": "KQ3QN9PXbTVehD1q"
+        },
+        {
+            "nome": "Usuário Playwright",
+            "email": "playwright_1798653644371@mail.com",
+            "password": "123456",
+            "administrador": "true",
+            "_id": "5yws6lhTECD4i2yQ"
+        },
+        {
+            "nome": "Admin Auto 1798653284407",
+            "email": "admin_1798653284407@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "kURGeBYEBn3DR8kp"
+        },
+        {
+            "nome": "Admin Auto 1798652569324",
+            "email": "admin_1798652569324@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "5C9kGNv4CQ1pFeTQ"
+        },
+        {
+            "nome": "Admin Auto 1798652526320",
+            "email": "admin_1798652526320@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "gOoJ9NDi8yePjhX7"
+        },
+        {
+            "nome": "marcus005",
+            "email": "13079_marcus_tp_005@teste.com",
+            "password": "senha005",
+            "administrador": "true",
+            "_id": "aDMzIRcJe58lnDoy"
+        },
+        {
+            "nome": "marcus005",
+            "email": "74835_marcus_tp_005@teste.com",
+            "password": "senha005",
+            "administrador": "true",
+            "_id": "PDISkAIyDIZJ8k8a"
+        },
+        {
+            "nome": "marcus001",
+            "email": "21471_marcus_tp_001@teste.com",
+            "password": "senha001",
+            "administrador": "true",
+            "_id": "lL8Vgh2yLQeE7cU4"
+        },
+        {
+            "nome": "marcus003",
+            "email": "66401_marcus_tp_003@teste.com",
+            "password": "senha003",
+            "administrador": "true",
+            "_id": "1gOqa8PzGGzuZ8fr"
+        },
+        {
+            "nome": "marcus005",
+            "email": "61520_marcus_tp_005@teste.com",
+            "password": "senha005",
+            "administrador": "true",
+            "_id": "6cfC9ps10OazfNFK"
+        },
+        {
+            "nome": "Admin Auto 1798651826333",
+            "email": "admin_1798651826333@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "xmHZMIAvK2cBjslm"
+        },
+        {
+            "nome": "marcus004_alterado",
+            "email": "38515_marcus_tp_004@teste.com",
+            "password": "senha004_alterado",
+            "administrador": "true",
+            "_id": "LAqPBJF8LuKnb2hU"
+        },
+        {
+            "nome": "marcus002",
+            "email": "74285_marcus_tp_002@teste.com",
+            "password": "senha002",
+            "administrador": "true",
+            "_id": "g0E654XZdeEESK8d"
+        },
+        {
+            "nome": "marcus001",
+            "email": "95166_marcus_tp_001@teste.com",
+            "password": "senha001",
+            "administrador": "true",
+            "_id": "kCKuj7ZHg9C00qDa"
+        },
+        {
+            "nome": "marcus003_alterado",
+            "email": "20966_marcus_tp_003@teste.com",
+            "password": "senha003_alterado",
+            "administrador": "true",
+            "_id": "fMlR25SXkc3HQtv6"
+        },
+        {
+            "nome": "marcus005",
+            "email": "29855_marcus_tp_005@teste.com",
+            "password": "senha005",
+            "administrador": "true",
+            "_id": "CF2szc2DMpgbGrKf"
+        },
+        {
+            "nome": "marcus003_alterado",
+            "email": "25845_marcus_tp_003@teste.com",
+            "password": "senha003_alterado",
+            "administrador": "true",
+            "_id": "1EFZD0suGairi0Vc"
+        },
+        {
+            "nome": "marcus003_alterado",
+            "email": "84740_marcus_tp_003@teste.com",
+            "password": "senha003_alterado",
+            "administrador": "true",
+            "_id": "BBAYf6SRMOdzLd5l"
+        },
+        {
+            "nome": "marcus002",
+            "email": "52984_marcus_tp_002@teste.com",
+            "password": "senha002",
+            "administrador": "true",
+            "_id": "in5CWwxbsBl9uF8b"
+        },
+        {
+            "nome": "marcus001",
+            "email": "23728_marcus_tp_001@teste.com",
+            "password": "senha001",
+            "administrador": "true",
+            "_id": "Jqh6h70YUdo29QH9"
+        },
+        {
+            "nome": "marcus002",
+            "email": "5844_marcus_tp_002@teste.com",
+            "password": "senha002",
+            "administrador": "true",
+            "_id": "7Ht8Zf2rYsAKICCu"
+        },
+        {
+            "nome": "marcus001",
+            "email": "47081_marcus_tp_001@teste.com",
+            "password": "senha001",
+            "administrador": "true",
+            "_id": "zCoTQY4Q2inUIm8K"
+        },
+        {
+            "nome": "marcus002",
+            "email": "23067_marcus_tp_002@teste.com",
+            "password": "senha002",
+            "administrador": "true",
+            "_id": "oQiJlNxlxELCdPz4"
+        },
+        {
+            "nome": "marcus001",
+            "email": "15031_marcus_tp_001@teste.com",
+            "password": "senha001",
+            "administrador": "true",
+            "_id": "GwaWZsIPl3Pkh0EZ"
+        },
+        {
+            "nome": "marcus002",
+            "email": "1070_marcus_tp_002@teste.com",
+            "password": "senha002",
+            "administrador": "true",
+            "_id": "nyuq7jDbDcngZINn"
+        },
+        {
+            "nome": "marcus001",
+            "email": "85701_marcus_tp_001@teste.com",
+            "password": "senha001",
+            "administrador": "true",
+            "_id": "Jpmc8nPHD9z2lNl3"
+        },
+        {
+            "nome": "QA",
+            "email": "qa.380231243@example.com",
+            "password": "Senha123",
+            "administrador": "false",
+            "_id": "pcNvym7HR0ZRe2PQ"
+        },
+        {
+            "nome": "José Pedro Gomes",
+            "email": "ana87.16e1e5c9c1@example.com",
+            "password": "*z8CGav_lFWo",
+            "administrador": "true",
+            "_id": "RgYe6RF8u6TjnRSj"
+        },
+        {
+            "nome": "Eduardo Aragão",
+            "email": "pireseloah.80ad5d50f7@example.com",
+            "password": "i)r(UAxa$Iu5",
+            "administrador": "false",
+            "_id": "ngyRgWOsQsHW7rn7"
+        },
+        {
+            "nome": "RF Automation Admin",
+            "email": "rf-automation.admin@example.com",
+            "password": "N5_o21bJvvZutIzYeRtRa-XY",
+            "administrador": "true",
+            "_id": "SAuTD2ykbP9PDKxz"
+        },
+        {
+            "nome": "Rafaela Rezende",
+            "email": "stephanycastro.15969f7a91@example.com",
+            "password": "u0KFogxk^6l#",
+            "administrador": "false",
+            "_id": "4u9WWpqTfA9V3eB8"
+        },
+        {
+            "nome": "marcus002_alterado",
+            "email": "marcus_tp_002@teste.com",
+            "password": "senha002_alterado",
+            "administrador": "true",
+            "_id": "fmtXtFzthHt7l1cE"
+        },
+        {
+            "nome": "Teste testado",
+            "email": "testadinho@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "j11adgqxXEV0lRmM"
+        },
+        {
+            "nome": "marcus001_alterado",
+            "email": "marcus_tp_001@teste.com",
+            "password": "senha001_alterado",
+            "administrador": "true",
+            "_id": "dB287zeJpPVRIjaN"
+        },
+        {
+            "nome": "Fulando na Silva",
+            "email": "beltrano@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "bar90dAXMochL2Ya"
+        },
+        {
+            "nome": "Many da Silva",
+            "email": "many@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "4U3OWG8yPGpL7zvO"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "Beltrano@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "g1OJVztp5WxcuIBk"
+        },
+        {
+            "nome": "Admin QA Tester",
+            "email": "admin_qa_master_test@serverest.dev",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "l5tkd8mWK2moCPw1"
+        },
+        {
+            "nome": "Alex Tester",
+            "email": "alex.mya9x925mid@example.com",
+            "password": "Har-Test2026!",
+            "administrador": "false",
+            "_id": "X7gp2JcFI4e1Irgz"
+        },
+        {
+            "nome": "Admin Auto 1798642997643",
+            "email": "admin_1798642997643@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "ZqUBpKe1GtBkJh5G"
+        },
+        {
+            "nome": "Admin Auto 1798642847980",
+            "email": "admin_1798642847980@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "UkCgpQjL6aiUDNfO"
+        },
+        {
+            "nome": "Admin Auto 1798642688141",
+            "email": "admin_1798642688141@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "N3oYFnB2UabXx8dj"
+        },
+        {
+            "nome": "Usuario Auto 1798642449842",
+            "email": "usuario_1798642449842@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "5s6U3xhgzbxxP1M6"
+        },
+        {
+            "nome": "Usuario Auto 1798642434317",
+            "email": "usuario_1798642434317@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "477DHODN1hPnjagA"
+        },
+        {
+            "nome": "Admin Auto 1798642422909",
+            "email": "admin_1798642422909@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "H7uvr0eeaJRALLPq"
+        },
+        {
+            "nome": "Alex Tester",
+            "email": "alex.mya9831tycj@example.com",
+            "password": "Har-Test2026!",
+            "administrador": "false",
+            "_id": "8XAaUi4VMjXszhd9"
+        },
+        {
+            "nome": "Usuario Auto 1798642214610",
+            "email": "usuario_1798642214610@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "jQLLRMRpqaH6tNrT"
+        },
+        {
+            "nome": "Usuario Auto 1798642200984",
+            "email": "usuario_1798642200984@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "kCspQSEEzneLV65t"
+        },
+        {
+            "nome": "Admin Auto 1798642190524",
+            "email": "admin_1798642190524@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "peEvsaPqR4cWEafZ"
+        },
+        {
+            "nome": "Admin Auto 1798642039545",
+            "email": "admin_1798642039545@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "guP0QDUEFi2B1lpS"
+        },
+        {
+            "nome": "Admin Auto 1798641530482",
+            "email": "admin_1798641530482@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "WCaq1WG4MfaZKneo"
+        },
+        {
+            "nome": "Admin Auto 1798641189489",
+            "email": "admin_1798641189489@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "WUyj6NlzEZDTdZUs"
+        },
+        {
+            "nome": "Admin Auto 1798641160934",
+            "email": "admin_1798641160934@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "dIQRkN8mQjSahqWN"
+        },
+        {
+            "nome": "Guilherme Gael",
+            "email": "gael@qa.com.br",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "7X1vZbwYnDphWRHy"
+        },
+        {
+            "nome": "Admin Auto 1798640559083",
+            "email": "admin_1798640559083@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "5qN7Ew8dNVW6cqMB"
+        },
+        {
+            "nome": "Usuario Auto 1798639771516",
+            "email": "usuario_1798639771516@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "TrtIkFFNXiHzS3fA"
+        },
+        {
+            "nome": "Usuario Auto 1798639763307",
+            "email": "usuario_1798639763307@qa.com",
+            "password": "senhaSegura123",
+            "administrador": "true",
+            "_id": "LE2PC1T7SlpSwMIz"
+        },
+        {
+            "nome": "Admin Auto 1798639751246",
+            "email": "admin_1798639751246@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "vJbsEfb9gXyvYe8c"
+        },
+        {
+            "nome": "Srta. Maria Fernanda Godins",
+            "email": "sophie.mangueira@yahoo.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "q1ZWnxlK1sSgTKhG"
+        },
+        {
+            "nome": "Maria Fernanda Cardoso Jr.",
+            "email": "benjamin.regueira@live.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "DHrnddso4WlRCU4g"
+        },
+        {
+            "nome": "Sirineu do Prado",
+            "email": "luiz.galvao@yahoo.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "0Na9IPGeRYpck4vP"
+        },
+        {
+            "nome": "Enrico Brites Neto",
+            "email": "pedromiguel.coutinho@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "5AbZDRAuYxRHucKp"
+        },
+        {
+            "nome": "Fernanda Paes",
+            "email": "marcia.garces@bol.com.br",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "8B1KPS33JCYzhDHn"
+        },
+        {
+            "nome": "Aline Lobos",
+            "email": "lara.damata@hotmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "VZJP9pID0Xvw5HWq"
+        },
+        {
+            "nome": "Isabella Marcondes",
+            "email": "pedrohenrique.madeira@gmail.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "yfBMPpTTpwBlnLU4"
+        },
+        {
+            "nome": "Yago Braga",
+            "email": "raul.peres@yahoo.com",
+            "password": "Senha@123",
+            "administrador": "true",
+            "_id": "I5UQ1zjgzjp9D6Xd"
+        },
+        {
+            "nome": "Admin Auto 1798638637740",
+            "email": "admin_1798638637740@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "qPlibE0pHwyyYAXy"
+        },
+        {
+            "nome": "Admin Auto 1798638603932",
+            "email": "admin_1798638603932@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "OzVWV6JNbnjMhcqW"
+        },
+        {
+            "nome": "Admin Auto 1798638563469",
+            "email": "admin_1798638563469@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "6KLEcmtNPDTkxlx6"
+        },
+        {
+            "nome": "Bruna",
+            "email": "justyna13@hoitalsp.com",
+            "password": "test123",
+            "administrador": "true",
+            "_id": "yzLxhb4qsh9hE11K"
+        },
+        {
+            "nome": "Bruna",
+            "email": "roxanneb50@hoitalsp.com",
+            "password": "test123",
+            "administrador": "false",
+            "_id": "PMxVZsBnu8WeRpEx"
+        },
+        {
+            "nome": "Admin Automation QA",
+            "email": "admin_automation_playwright@serverest.qa",
+            "password": "AdminPass@123",
+            "administrador": "true",
+            "_id": "sESUphE2cHStIrke"
+        },
+        {
+            "nome": "Admin Auto 1798637395145",
+            "email": "admin_1798637395145@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "nYJwlK5Vtlftu6gG"
+        },
+        {
+            "nome": "Admin Auto 1798637370846",
+            "email": "admin_1798637370846@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "H6oOSpbX0phKh7jh"
+        },
+        {
+            "nome": "Admin Auto 1798637331901",
+            "email": "admin_1798637331901@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "5v8jq6vCMTLuwSQj"
+        },
+        {
+            "nome": "Admin Auto 1798637295517",
+            "email": "admin_1798637295517@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "dgvVvkyHcg8K6GDY"
+        },
+        {
+            "nome": "Matheus Louzada",
+            "email": "lavinia.dapenha@yahoo.com",
+            "password": "Test@12345",
+            "administrador": "true",
+            "_id": "V76vViUYArHKJ2eb"
+        },
+        {
+            "nome": "Isis Palhares",
+            "email": "ryan.crespo@yahoo.com",
+            "password": "Test@12345",
+            "administrador": "true",
+            "_id": "ubptszDyMzMPjai9"
+        },
+        {
+            "nome": "Fernando Munhoz Jr.",
+            "email": "otavio.carvalho@yahoo.com",
+            "password": "Test@12345",
+            "administrador": "true",
+            "_id": "N1M5V0nKwHw8i18w"
+        },
+        {
+            "nome": "Admin Auto 1798636634683",
+            "email": "admin_1798636634683@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "MuF0DZLxMkn3Wtii"
+        },
+        {
+            "nome": "fulano",
+            "email": "teste@teste.com.br",
+            "password": "123456",
+            "administrador": "false",
+            "_id": "SSzON6nC4ygzCQ3j"
+        },
+        {
+            "nome": "Rafael Zanella",
+            "email": "rafaelzanella17@gmail.com",
+            "password": "123456",
+            "administrador": "true",
+            "_id": "eVIfXBpWo6XSYI1x"
+        },
+        {
+            "nome": "QA User 1798633434610",
+            "email": "qa.user.1798633434610@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "APX6O150AuTmRcAU"
+        },
+        {
+            "nome": "QA User 1798633428570",
+            "email": "qa.user.1798633428570@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "RAzu51ik2EgFbOm2"
+        },
+        {
+            "nome": "QA User 1798633425046",
+            "email": "qa.user.1798633425046@mail.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "uPCr5eUyjpe3SBvu"
+        },
+        {
+            "nome": "QA User 1798633421531",
+            "email": "qa.user.1798633421531@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "vCHY46ZUjngiijum"
+        },
+        {
+            "nome": "QA Usuario 1798633414567-1642",
+            "email": "qa.usuario.1798633414567-1642@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "1Klj8JzksanEkx69"
+        },
+        {
+            "nome": "QA Usuario 1798633413634-9850",
+            "email": "qa.usuario.1798633413634-9850@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "w4vSrA40laZmCA2f"
+        },
+        {
+            "nome": "QA Usuario 1798633412667-4571",
+            "email": "qa.usuario.1798633412667-4571@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "bvbmgF8agq19uu5d"
+        },
+        {
+            "nome": "QA Usuario 1798632896928-2787",
+            "email": "qa.usuario.1798632896928-2787@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "wnkerC78OG8ioqWN"
+        },
+        {
+            "nome": "QA Usuario 1798632896131-4451",
+            "email": "qa.usuario.1798632896131-4451@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "jbHRetQxDrnaN0hg"
+        },
+        {
+            "nome": "QA Usuario 1798632895317-4363",
+            "email": "qa.usuario.1798632895317-4363@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "0dR7yBbwjDmWtjXH"
+        },
+        {
+            "nome": "QA User 1798632878367",
+            "email": "qa.user.1798632878367@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "Cy9aoc7ATeVwpQHg"
+        },
+        {
+            "nome": "QA User 1798632871603",
+            "email": "qa.user.1798632871603@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "ArzcCnd4C9X89BAL"
+        },
+        {
+            "nome": "QA User 1798632867419",
+            "email": "qa.user.1798632867419@mail.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "WKWW9OSdNoKKJ0ol"
+        },
+        {
+            "nome": "QA User 1798632863329",
+            "email": "qa.user.1798632863329@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "jtnGNj0qjIhxPjOA"
+        },
+        {
+            "nome": "QA User 1798632552499",
+            "email": "qa.user.1798632552499@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "tDctP7dE1PabPGM2"
+        },
+        {
+            "nome": "QA User 1798632546543",
+            "email": "qa.user.1798632546543@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "ACQ1f4NutBfidDvC"
+        },
+        {
+            "nome": "QA User 1798632542905",
+            "email": "qa.user.1798632542905@mail.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "kRnQ8fqJ73q2Ih3G"
+        },
+        {
+            "nome": "QA User 1798632538926",
+            "email": "qa.user.1798632538926@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "X88WC8hoHywfg2uF"
+        },
+        {
+            "nome": "QA Usuario 1798632532396-6800",
+            "email": "qa.usuario.1798632532396-6800@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "3PZxKFN3TC6hoNwR"
+        },
+        {
+            "nome": "QA Usuario 1798632531493-2030",
+            "email": "qa.usuario.1798632531493-2030@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "mLoTNDNgoNz75K6U"
+        },
+        {
+            "nome": "QA Usuario 1798632530536-8081",
+            "email": "qa.usuario.1798632530536-8081@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "CEDnoZTrt8u3dbiT"
+        },
+        {
+            "nome": "QA User 1798632501237",
+            "email": "qa.user.1798632501237@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "KL1Q1HDtDpCIBmUG"
+        },
+        {
+            "nome": "QA User 1798632495123",
+            "email": "qa.user.1798632495123@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "goAbuYc8yE8dte7p"
+        },
+        {
+            "nome": "QA User 1798632491222",
+            "email": "qa.user.1798632491222@mail.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "iGiotM18Lu7E0bBe"
+        },
+        {
+            "nome": "QA User 1798632487114",
+            "email": "qa.user.1798632487114@mail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "u8BK232qmNcanv08"
+        },
+        {
+            "nome": "Admin QA",
+            "email": "admin@qa.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "Jjg9pFa0ziUqJb1H"
+        },
+        {
+            "nome": "QA Usuario 1798632478644-4607",
+            "email": "qa.usuario.1798632478644-4607@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "lTzD5JxC1hxMPia7"
+        },
+        {
+            "nome": "QA Usuario 1798632477742-5148",
+            "email": "qa.usuario.1798632477742-5148@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "W1cuQIfO3NEO52sk"
+        },
+        {
+            "nome": "QA Usuario 1798632476564-8171",
+            "email": "qa.usuario.1798632476564-8171@mail.com",
+            "password": "Teste@123",
+            "administrador": "false",
+            "_id": "K2FY8ww5f9obisRa"
+        },
+        {
+            "nome": "Maria Qa",
+            "email": "maria.qa.1798628994196@teste.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0MivUfpFInKdLQ5I"
+        },
+        {
+            "nome": "Maria Qa",
+            "email": "maria.qa.1798628828294@teste.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "9hqPuzzpTfVwdair"
+        },
+        {
+            "nome": "Mr. Andy Weissnat",
+            "email": "Joanny_Kessler24@gmail.com",
+            "password": "teste123",
+            "administrador": "true",
+            "_id": "8vfnahmXfUFIy5Aw"
+        },
+        {
+            "nome": "Luciana",
+            "email": "Dina.Johns@gmail.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "s9lK0BYK6KMAwSyC"
+        },
+        {
+            "nome": "Luciana Valeriana",
+            "email": "Cortez.Hilll74@gmail.com",
+            "password": "teste123",
+            "administrador": "false",
+            "_id": "T862Oe8YBQiWJBuw"
+        },
+        {
+            "nome": "Maria Qa",
+            "email": "maria.qa.1798628357389@teste.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "ydMNEjzZ7gZheee6"
+        },
+        {
+            "nome": "Comprador QA Enio",
+            "email": "qa_kaio_1798626615748_528@qatest.com",
+            "password": "teste",
+            "administrador": "false",
+            "_id": "az6RNK2EUKy6NyUv"
+        },
+        {
+            "nome": "Admin Carrinho QA",
+            "email": "qa_kaio_1798626615499_9009@qatest.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "8mW2UIuMBVTaZ9fJ"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
