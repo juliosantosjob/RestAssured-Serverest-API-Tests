@@ -1,0 +1,23 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.16, rate_limit;st=ok;dur=0.09, schema;st=ok;dur=0.40, read;st=ok;dur=0.40
+x-cloud-trace-context=f0b142b772bc0e1875a62576bd0ea036
+date=Fri, 01 Jan 2027 01:08:30 GMT
+server=Google Frontend
+Content-Length=158
+Body: {
+    "nome": "Brooks",
+    "email": "roxann.wolff@gmail.com",
+    "password": "v5a8vzqg8rxc6v1",
+    "administrador": "true",
+    "_id": "0jse0zM8awE1jBmY"
+}

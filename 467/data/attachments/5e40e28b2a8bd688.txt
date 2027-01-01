@@ -1,0 +1,35 @@
+Status Code: 200
+Headers: x-robots-tag=noindex
+access-control-allow-origin=*
+access-control-expose-headers=X-ServeRest-Stages,Retry-After
+x-dns-prefetch-control=off
+x-frame-options=SAMEORIGIN
+strict-transport-security=max-age=15552000; includeSubDomains
+x-download-options=noopen
+x-content-type-options=nosniff
+x-xss-protection=1; mode=block
+content-type=application/json; charset=utf-8
+x-serverest-stages=body;st=ok;dur=0.13, rate_limit;st=ok;dur=0.10, schema;st=ok;dur=0.12, read;st=ok;dur=0.42
+x-cloud-trace-context=24a8eae99c7477b1db9419ab50fa67a5
+date=Fri, 01 Jan 2027 01:08:29 GMT
+server=Google Frontend
+Content-Length=469
+Body: {
+    "quantidade": 2,
+    "usuarios": [
+        {
+            "nome": "Brooks",
+            "email": "roxann.wolff@gmail.com",
+            "password": "v5a8vzqg8rxc6v1",
+            "administrador": "true",
+            "_id": "0jse0zM8awE1jBmY"
+        },
+        {
+            "nome": "Fulano da Silva",
+            "email": "fulano@qa.com",
+            "password": "teste",
+            "administrador": "true",
+            "_id": "0uxuPY0cbmQhpEz1"
+        }
+    ]
+}
